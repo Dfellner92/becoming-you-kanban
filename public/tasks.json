@@ -1,0 +1,159 @@
+[
+  {
+    "id": "task-1",
+    "title": "Design login page UI",
+    "description": "Create wireframes and high-fidelity mockups for the login page.",
+    "status": "Scheduled",
+    "assignee": "Alice",
+    "tags": [
+      "design",
+      "ui"
+    ]
+  },
+  {
+    "id": "task-2",
+    "title": "Implement login API",
+    "description": "Hook up the login form to the auth API with proper error handling.",
+    "status": "Scheduled",
+    "assignee": "Bob",
+    "tags": [
+      "auth",
+      "backend"
+    ]
+  },
+  {
+    "id": "task-3",
+    "title": "Accessibility pass",
+    "description": "Ensure keyboard navigation and ARIA labels on auth pages.",
+    "status": "Scheduled",
+    "assignee": "Charlie",
+    "tags": [
+      "a11y"
+    ]
+  },
+  {
+    "id": "task-4",
+    "title": "Set up Tailwind theme",
+    "description": "Define base colors, spacing scale, and typography.",
+    "status": "Scheduled",
+    "assignee": "Dana",
+    "tags": [
+      "styling",
+      "tailwind"
+    ]
+  },
+  {
+    "id": "task-5",
+    "title": "User can create task",
+    "description": "Add create modal and persist to localStorage.",
+    "status": "In Progress",
+    "assignee": "Alice",
+    "tags": [
+      "feature",
+      "storage"
+    ]
+  },
+  {
+    "id": "task-6",
+    "title": "Filter by tag/assignee",
+    "description": "Add simple filters and memoize derived lists.",
+    "status": "In Progress",
+    "assignee": "Bob",
+    "tags": [
+      "filters",
+      "ux"
+    ]
+  },
+  {
+    "id": "task-7",
+    "title": "Drag between columns",
+    "description": "Use dnd-kit to move tasks and update status.",
+    "status": "In Progress",
+    "assignee": "Charlie",
+    "tags": [
+      "dnd",
+      "feature"
+    ]
+  },
+  {
+    "id": "task-8",
+    "title": "Task detail view",
+    "description": "Create dynamic route with edit/delete controls.",
+    "status": "In Progress",
+    "assignee": "Dana",
+    "tags": [
+      "routing"
+    ]
+  },
+  {
+    "id": "task-9",
+    "title": "Empty/loading states",
+    "description": "Meaningful skeletons and empty messages.",
+    "status": "Done",
+    "assignee": "Alice",
+    "tags": [
+      "ux"
+    ]
+  },
+  {
+    "id": "task-10",
+    "title": "Error boundaries",
+    "description": "Show friendly errors when storage is unavailable.",
+    "status": "Done",
+    "assignee": "Bob",
+    "tags": [
+      "error",
+      "ux"
+    ]
+  },
+  {
+    "id": "task-11",
+    "title": "Mobile grid tweaks",
+    "description": "Ensure columns stack on narrow screens.",
+    "status": "Done",
+    "assignee": "Charlie",
+    "tags": [
+      "responsive"
+    ]
+  },
+  {
+    "id": "task-12",
+    "title": "README pass",
+    "description": "Document setup, decisions, and tradeoffs.",
+    "status": "Done",
+    "assignee": "Dana",
+    "tags": [
+      "docs"
+    ]
+  },
+  {
+    "id": "task-13",
+    "title": "Lint/Format config",
+    "description": "Adopt next lint and sensible rules.",
+    "status": "Done",
+    "assignee": "Alice",
+    "tags": [
+      "chore"
+    ]
+  },
+  {
+    "id": "task-14",
+    "title": "Seed data loader",
+    "description": "Load /public/tasks.json if storage is empty.",
+    "status": "Done",
+    "assignee": "Bob",
+    "tags": [
+      "storage"
+    ]
+  },
+  {
+    "id": "task-15",
+    "title": "Refactor components",
+    "description": "Extract Column and TaskCard for reuse.",
+    "status": "Done",
+    "assignee": "Charlie",
+    "tags": [
+      "refactor"
+    ]
+  }
+]
